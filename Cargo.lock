@@ -4457,6 +4457,7 @@ dependencies = [
 name = "moq-e2ee"
 version = "0.0.26"
 dependencies = [
+ "anyhow",
  "base64 0.23.1",
  "bench-harness",
  "bytes",
@@ -4465,10 +4466,12 @@ dependencies = [
  "moq-crypto",
  "moq-e2ee",
  "moq-net",
+ "moq-tokio",
  "rind",
  "serde_json",
  "thiserror 2.0.21",
  "tokio",
+ "url",
  "uuid",
  "workspace-hack",
  "zeroize",
