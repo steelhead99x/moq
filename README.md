@@ -163,3 +163,7 @@ Licensed under either:
 - MIT license ([LICENSE-MIT](LICENSE-MIT) or https://opensource.org/licenses/MIT)
 
 **Exception:** the OBS plugin under [`cpp/obs/`](cpp/obs) is licensed under **GPL-2.0-or-later** (see [`cpp/obs/LICENSE`](cpp/obs/LICENSE)), because it links OBS Studio's `libobs`, which is GPL-2.0. This is a separately-distributable work; per GPLv2 its presence in this repository is mere aggregation and does not affect the MIT/Apache licensing of the rest of the project. `libmoq` and the other moq crates remain MIT/Apache.
+
+## Local encrypted voice demo
+
+The [voice loopback demo](demo/hikd-voice/README.md) was verified on November 28, 2026, using upstream baseline `967cfe335`. The loopback relay delivered all 64,044 bytes of the synthetic voice-agent WAV through the experimental rind-backed `moq-e2ee` profile. The recovered WAV matched the original byte for byte. The test used a temporary TLS root and an ephemeral encryption credential. The demo processes a completed WAV. Remote key distribution, browser playback, and live carrier integration remain separate work.
